@@ -278,7 +278,7 @@ function dessiner() {
   if (!o) {
     panneau.replaceChildren(haut, el("div", { className: "k-vide" },
       el("p", { textContent: enCours().length ? "Choisis un ouvrage en cours, ou commence-en un nouveau." : "Aucun ouvrage en cours." }),
-      bouton("Nouvel ouvrage", nouveau, "k-plein"), listeOuvrages(), boutonFinis()), el("div"));
+      bouton("Nouvel ouvrage", nouveau, "k-orange"), listeOuvrages(), boutonFinis()), el("div"));
     return;
   }
   const e = o.encours;

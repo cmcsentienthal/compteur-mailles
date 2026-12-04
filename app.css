@@ -181,3 +181,8 @@ html.noel .k-voix, html.noel .k-entendu:not(:empty) { background: var(--noel-car
   .k-milieu .k-autres { grid-column: 1 / -1; order: 4; }
 }
 .k-defile { overflow-x: auto; max-width: 100%; }
+/* 04/12 : écran sans ouvrage — « Nouvel ouvrage » en ovale allongé, petit, orange (sa demande) ; plus d'étirement en hauteur */
+.k-vide { align-content: center; }
+.k-btn.k-orange { color: #3A1D00; background: linear-gradient(180deg, #FFC24A, #F28C0F 55%, #C85A00); border-color: transparent;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .35); padding: 9px 26px; font-size: 1rem; }
+.k-btn.k-orange:hover { filter: brightness(1.1); background: linear-gradient(180deg, #FFC24A, #F28C0F 55%, #C85A00); }
