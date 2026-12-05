@@ -6,7 +6,7 @@
  *  l'ancien contenu en cache, et tu n'as aucun moyen de le voir.
  * ════════════════════════════════════════════════════════════════════
  */
-const VERSION = '1.00.04';
+const VERSION = '1.00.05';
 
 const CACHE = `compteur-mailles-${VERSION}`;
 const CACHE_MODELE = 'compteur-modele';   // le modèle de voix (41 Mo), le temps de son installation : jamais effacé ici
